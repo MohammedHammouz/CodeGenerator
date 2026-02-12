@@ -1,0 +1,6 @@
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\bin\Debug\CodeGeneratorsDataacess.dll
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\bin\Debug\CodeGeneratorsDataacess.pdb
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\obj\Debug\CodeGeneratorsDataacess.csproj.AssemblyReference.cache
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\obj\Debug\CodeGeneratorsDataacess.csproj.CoreCompileInputs.cache
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\obj\Debug\CodeGeneratorsDataacess.dll
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGeneratorsDataacess\obj\Debug\CodeGeneratorsDataacess.pdb

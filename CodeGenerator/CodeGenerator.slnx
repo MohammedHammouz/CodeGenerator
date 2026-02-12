@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CodeGenerator/CodeGenerator.csproj" Id="0d260ea0-a569-4d76-a6c9-1c448f7aa51d" />
+  <Project Path="CodeGeneratorsBusiness/CodeGeneratorsBusiness.csproj" Id="4f6f643d-a509-4ce6-88bb-c3ef6a10c96f" />
+  <Project Path="CodeGeneratorsDataacess/CodeGeneratorsDataacess.csproj" Id="e2c8ddf5-9c52-409c-8651-8575d56e76bf" />
+</Solution>

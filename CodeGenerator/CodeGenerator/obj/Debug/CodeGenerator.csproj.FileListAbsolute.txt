@@ -1,0 +1,30 @@
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.exe.config
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.exe
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.pdb
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.AssemblyReference.cache
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.Form1.resources
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.Properties.Resources.resources
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.GenerateResource.cache
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.exe
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.pdb
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsBusiness.dll
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsBusiness.pdb
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\obj\Debug\CodeGene.5CC6BE46.Up2Date
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsDataacess.dll
+C:\Users\m7ama\source\repos\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsDataacess.pdb
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.exe.config
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.exe
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGenerator.pdb
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsBusiness.dll
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsDataacess.dll
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsBusiness.pdb
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\bin\Debug\CodeGeneratorsDataacess.pdb
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.AssemblyReference.cache
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.Form1.resources
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.Properties.Resources.resources
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.GenerateResource.cache
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.csproj.CoreCompileInputs.cache
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGene.5CC6BE46.Up2Date
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.exe
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.pdb
