@@ -28,3 +28,4 @@ C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeG
 C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGene.5CC6BE46.Up2Date
 C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.exe
 C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.pdb
+C:\Users\m7ama\OneDrive\Desktop\Code Generator\CodeGenerator\CodeGenerator\CodeGenerator\obj\Debug\CodeGenerator.exe.config
